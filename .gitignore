@@ -1,3 +1,4 @@
 *.class
 .direnv
 EstAula01/
+flake.lock
